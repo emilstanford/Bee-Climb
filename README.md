@@ -22,6 +22,9 @@ This is a small game I made in Unity to exercise and develop good coding and gam
 
 You are a small honeybee escaping the hive while it is getting smoked out. The higher you rise, the better your score. Obstacles line the path and hitting one stops your momentum, bringing you closer to the hazardous smoke.
 
+## Known Issues
+Yes, I know there is no audio. That is a task for a later update.
+
 ## License
 Copyright (c) 2026 Emil. All rights reserved.
 
